@@ -1,8 +1,7 @@
-# Status
+# Project status
 
-Prepared as a starter on 2026-12-10.
+**Stage:** Prompt and evaluation materials prepared; model experiment pending.
 
-Project: few-shot-prompt-makeover-healthcare
-Course segment: Day 2
+Completed: safety-constrained rewrite prompt, few-shot examples, 10-case fictional evaluation dataset and paired evaluation method.
 
-Do not describe this repository as fully tested or deployed until the corresponding work has actually been completed.
+Pending: run both prompt conditions, save raw outputs, score preservation/readability and report failures. No accuracy improvement is claimed.
