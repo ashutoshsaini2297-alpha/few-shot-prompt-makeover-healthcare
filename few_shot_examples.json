@@ -1,0 +1,10 @@
+[
+  {
+    "input": "Return for review as advised by the treating clinician.",
+    "output": "Please come back for your follow-up visit on the date your doctor gave you."
+  },
+  {
+    "input": "Seek urgent medical attention if symptoms worsen.",
+    "output": "If you start feeling worse, get medical help urgently."
+  }
+]
