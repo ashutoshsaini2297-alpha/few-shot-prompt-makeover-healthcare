@@ -1,7 +1,12 @@
 # Project status
 
-**Stage:** Prompt and evaluation materials prepared; model experiment pending.
+**Status:** Prompt and paired evaluation materials prepared; model experiment pending.
 
-Completed: safety-constrained rewrite prompt, few-shot examples, 10-case fictional evaluation dataset and paired evaluation method.
+## Implemented
+- Safety-constrained discharge-text rewriting prompt.
+- Few-shot examples and 10 fictional evaluation cases.
+- Paired zero-shot/few-shot scoring method with critical safety-failure rules.
+- Automated artifact validation: passing.
 
-Pending: run both prompt conditions, save raw outputs, score preservation/readability and report failures. No accuracy improvement is claimed.
+## Still required
+Run both prompt conditions on the same cases, preserve raw outputs, score each case and report critical errors. No accuracy improvement is claimed. This is not for patient-specific use.
